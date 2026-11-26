@@ -12,7 +12,7 @@ One line to make the judge laugh: my code has no bugs. It has features nobody ha
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (178 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (174 characters, one line, deterministic).
 
 ---
 
